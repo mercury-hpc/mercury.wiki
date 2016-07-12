@@ -2,8 +2,8 @@ We will meet at Intel’s Longmont, CO, office for a 1-day meeting to discuss ou
 
 ##Travel
 If you are traveling to Longmont, fly into the Denver International Airport.   Depending on traffic, Longmont is about an hour northwest of the airport (the E-470 toll road is the fastest route, especially at rush hour).   
-Our meeting room is through the southwest entrance of the Intel office:  Intel Corporation, 1921 Corporate Center Circle #3f, Longmont, CO 80501
-There are several hotels nearby.  Intel has a low negotiated rate with the Best Western Plus Plaza Hotel, 1900 Ken Pratt Boulevard, Longmont, CO 80501
+Our meeting room is through the southwest entrance of the Intel office:  Intel Corporation, 1921 Corporate Center Circle #3f, Longmont, CO 80501   
+There are several hotels nearby.  Intel has a low negotiated rate with the Best Western Plus Plaza Hotel, 1900 Ken Pratt Boulevard, Longmont, CO 80501   
 If you are interested in dialing-in, please contact John Carrier for the meeting information.
 ##Agenda
 ###Morning 
@@ -16,28 +16,28 @@ Each organization (Argonne, THG, Intel) will spend 45-60 min describing what the
     * Walk through some example use-cases
 
 * Intel
-** An overview of our current projects that use Mercury
-*** I/O Forwarding
-*** CPPR
-*** DAOS
-*** libfabrics NAL and Mercury "self-test"
+    * An overview of our current projects that use Mercury
+        * I/O Forwarding
+        * CPPR
+        * DAOS
+        * libfabrics NAL and Mercury "self-test"
 
 ###Afternoon
 Discuss open topics raised during the morning, or whatever else the developers want to spend time on.   Topics below arranged in no particular order.
 * Argonne
-** Multi-user scenarios
-** Group membership
-** Transport roadmaps (libfabric?)
-** Standardizing benchmarking
-** Leveraging lnet experiences/expertise
+    * Multi-user scenarios
+    * Group membership
+    * Transport roadmaps (libfabric?)
+    * Standardizing benchmarking
+    * Leveraging lnet experiences/expertise
 
 * Intel
-** Numa affinity & scaling
-*** Abort in-flight RPC/bulk
-*** Flow control - limiting #inflight RPCs
-*** RPC rate/throughput
-*** RPC packing/unpacking (reducing memory access)
-** Group & collective
-** Security Model
+    * Numa affinity & scaling
+        * Abort in-flight RPC/bulk
+        * Flow control - limiting #inflight RPCs
+        * RPC rate/throughput
+        * RPC packing/unpacking (reducing memory access)
+    * Group & collective
+    * Security Model
 
 Questions? contact john.carrier at intel.com
