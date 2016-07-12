@@ -6,6 +6,7 @@ Our meeting room is through the southwest entrance of the Intel office:  Intel C
 There are several hotels nearby.  Intel has a low negotiated rate with the Best Western Plus Plaza Hotel, 1900 Ken Pratt Boulevard, Longmont, CO 80501   
 If you are interested in dialing-in, please contact John Carrier for the meeting information.
 ##Agenda
+The meeting will start at 8am CT.  The agenda topics below were collected from emails.  We will refine the agenda after the meeting starts. 
 ###Morning 
 Each organization (Argonne, THG, Intel) will spend 45-60 min describing what they are doing with Mercury, their areas of concern, and their ideas for additional discussion.  
 * Argonne
