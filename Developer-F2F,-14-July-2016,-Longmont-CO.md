@@ -9,11 +9,11 @@ If you are interested in dialing-in, please contact John Carrier for the meeting
 ###Morning 
 Each organization (Argonne, THG, Intel) will spend 45-60 min describing what they are doing with Mercury, their areas of concern, and their ideas for additional discussion.  
 * Argonne
-** What we're using mercury for
-** Concurrency strategy
-** Programming model
-** Current benchmarking methods
-** Walk through some example use-cases
+    * What we're using mercury for
+    * Concurrency strategy
+    * Programming model
+    * Current benchmarking methods
+    * Walk through some example use-cases
 
 * Intel
 ** An overview of our current projects that use Mercury
