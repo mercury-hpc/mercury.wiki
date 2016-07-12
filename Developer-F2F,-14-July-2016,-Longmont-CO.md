@@ -9,35 +9,35 @@ If you are interested in dialing-in, please contact John Carrier for the meeting
 ###Morning 
 Each organization (Argonne, THG, Intel) will spend 45-60 min describing what they are doing with Mercury, their areas of concern, and their ideas for additional discussion.  
 * Argonne
--- What we're using mercury for
--- Concurrency strategy
--- Programming model
--- Current benchmarking methods
--- Walk through some example use-cases
+** What we're using mercury for
+** Concurrency strategy
+** Programming model
+** Current benchmarking methods
+** Walk through some example use-cases
 
 * Intel
--- An overview of our current projects that use Mercury
---- I/O Forwarding
---- CPPR
---- DAOS
---- libfabrics NAL and Mercury "self-test"
+** An overview of our current projects that use Mercury
+*** I/O Forwarding
+*** CPPR
+*** DAOS
+*** libfabrics NAL and Mercury "self-test"
 
 ###Afternoon
-Discuss open topics (eg Intel’s protocol proposals, groups, and group membership), topics raised during the morning, or whatever else the developers want to spend time on.   Topics below arranged in no particular order.
+Discuss open topics raised during the morning, or whatever else the developers want to spend time on.   Topics below arranged in no particular order.
 * Argonne
--- Multi-user scenarios
--- Group membership
--- Transport roadmaps (libfabric?)
--- Standardizing benchmarking
--- Leveraging lnet experiences/expertise
+** Multi-user scenarios
+** Group membership
+** Transport roadmaps (libfabric?)
+** Standardizing benchmarking
+** Leveraging lnet experiences/expertise
 
 * Intel
--- Numa affinity & scaling
---- Abort in-flight RPC/bulk
---- Flow control - limiting #inflight RPCs
---- RPC rate/throughput
---- RPC packing/unpacking (reducing memory access)
--- Group & collective
--- Security Model
+** Numa affinity & scaling
+*** Abort in-flight RPC/bulk
+*** Flow control - limiting #inflight RPCs
+*** RPC rate/throughput
+*** RPC packing/unpacking (reducing memory access)
+** Group & collective
+** Security Model
 
 Questions? contact john.carrier at intel.com
