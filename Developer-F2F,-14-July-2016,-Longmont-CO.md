@@ -23,6 +23,18 @@ Each organization (Argonne, THG, Intel) will spend 45-60 min describing what the
         * DAOS
         * libfabrics NAL and Mercury "self-test"
 
+* HDF Group
+    * Mercury for HDF5
+    * Mercury layers and recent changes / progress model
+    * Mercury development
+        * Cancellation
+        * Shared memory and progress on multiple NAs
+        * Lookup improvements
+        * RMA improvements
+    * Contributing to mercury
+        * Documentation / website / wiki / github
+        * Testing infrastructure / Pull requests
+        * Future release roadmap
 ###Afternoon
 Discuss open topics raised during the morning, or whatever else the developers want to spend time on.   Topics below arranged in no particular order.
 * Argonne
