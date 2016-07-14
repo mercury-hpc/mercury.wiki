@@ -52,5 +52,8 @@ Discuss open topics raised during the morning, or whatever else the developers w
         * RPC packing/unpacking (reducing memory access)
     * Group & collective
     * Security Model
+    * Independent progress on context
+    * Remotely addressable context
+
 
 Questions? contact john.carrier at intel.com
