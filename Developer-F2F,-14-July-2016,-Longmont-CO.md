@@ -9,21 +9,21 @@ If you are interested in dialing-in, please contact John Carrier for the meeting
 The meeting will start at 8am MT.  The agenda topics below were collected from emails.  We will refine the agenda after the meeting starts. 
 ###Morning 
 Each organization (Argonne, THG, Intel) will spend 45-60 min describing what they are doing with Mercury, their areas of concern, and their ideas for additional discussion.  
-* Argonne
+* Argonne ([slides](https://github.com/mercury-hpc/mercury-hpc.github.io/blob/master/assets/2016-07-14_F2F/anl-hg-f2f-2016-07.pdf))
     * What we're using mercury for
     * Concurrency strategy
     * Programming model
     * Current benchmarking methods
     * Walk through some example use-cases
 
-* Intel
+* Intel ([slides](https://github.com/mercury-hpc/mercury-hpc.github.io/blob/master/assets/2016-07-14_F2F/mercury%20discussion%20-%20Jul2016_Liu.pdf))
     * An overview of our current projects that use Mercury
         * I/O Forwarding
         * CPPR
         * DAOS
         * libfabrics NAL and Mercury "self-test"
 
-* HDF Group
+* HDF Group ([slides](https://github.com/mercury-hpc/mercury-hpc.github.io/blob/master/assets/2016-07-14_F2F/2016-07-14-Intel-meeting_Soumagne.pdf))
     * Mercury for HDF5
     * Mercury layers and recent changes / progress model
     * Mercury development
